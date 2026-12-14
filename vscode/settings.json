@@ -504,4 +504,5 @@
   "chat.fontSize": 14,
   "chat.editor.lineHeight": 1.6,
   "chat.viewSessions.orientation": "stacked",
+  "redhat.telemetry.enabled": false,
 }
