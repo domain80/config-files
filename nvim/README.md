@@ -1,34 +1,25 @@
-# AstroNvim Template
+# nvim-config
 
-**NOTE:** This is for AstroNvim v6+
+My Neovim config: lazy.nvim, snacks.nvim (picker and explorer), AstroNvim-style keys, and language servers and syntax parsers installed automatically the first time you open a file type.
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
+Every key is in [KEYMAPS.md](KEYMAPS.md), and `lua/config/keymaps.lua` is the only file that binds keys.
 
-## 🛠️ Installation
+## Install
 
-#### Make a backup of your current nvim and shared folder
+Needs Neovim 0.12 or later, git, a C compiler and ripgrep.
 
-```shell
-mv ~/.config/nvim ~/.config/nvim.bak
-mv ~/.local/share/nvim ~/.local/share/nvim.bak
-mv ~/.local/state/nvim ~/.local/state/nvim.bak
-mv ~/.cache/nvim ~/.cache/nvim.bak
+With [nvim-to](https://github.com/domain80/nvim-to) (it keeps your current config):
+
+```sh
+nvim-to pull domain80/nvim-config
+NVIM_APPNAME=nvim-from-nvim-config nvim
 ```
 
-#### Create a new user repository from this template
+Or by hand, into a separate folder:
 
-Press the "Use this template" button above to create a new repository to store your user configuration.
-
-You can also just clone this repository directly if you do not want to track your user configuration in GitHub.
-
-#### Clone the repository
-
-```shell
-git clone https://github.com/<your_user>/<your_repository> ~/.config/nvim
+```sh
+git clone https://github.com/domain80/nvim-config ~/.config/nvim-config
+NVIM_APPNAME=nvim-config nvim
 ```
 
-#### Start Neovim
-
-```shell
-nvim
-```
+To make it your main config, move your current `~/.config/nvim` aside and clone into `~/.config/nvim` instead.
