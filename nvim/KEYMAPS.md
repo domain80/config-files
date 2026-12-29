@@ -53,3 +53,5 @@ LSP: `grn` rename, `gra` code action, `grr` references, `gri` implementation,
 `grt` type definition, `gO` document symbols, `K` hover, `<C-s>` (insert)
 signature help. `gc`/`gcc` comment toggle. `]d`/`[d` diagnostics.
 `<C-w>h/j/k/l` window moves.
+Folds (treesitter, files open unfolded): `za` toggle, `zc` close, `zo` open,
+`zM` close all, `zR` open all, `zj`/`zk` next/previous fold.

@@ -30,3 +30,10 @@ o.timeoutlen = 500
 o.virtualedit = "block"
 o.completeopt = "menu,menuone,noselect"
 o.showmode = false -- the statusline shows the mode
+
+-- Folds come from treesitter, so every function, block and table that the
+-- parser knows folds. Files open fully unfolded; za toggles, zM/zR close/open all.
+o.foldmethod = "expr"
+o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+o.foldlevel = 99
+o.foldlevelstart = 99
